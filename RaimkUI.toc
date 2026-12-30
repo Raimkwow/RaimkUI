@@ -1,0 +1,29 @@
+## Interface: 120105, 120107
+## Title: Raimk|cff00c0ffUI|r
+## Notes: Blizzard's interface, refined: borders, bars that fade, Dark Mode, unit frames, item levels, Mythic+ teleports and profiles.
+## Author: RaimkEU
+## X-License: All Rights Reserved
+## X-Copyright: Copyright (c) 2026 RaimkEU
+## X-Curse-Project-ID: 1895707
+## Version: 1.0.1
+## IconTexture: Interface\AddOns\RaimkUI\media\raimkui-brand-r-steel.tga
+## SavedVariables: RaimkUIDB, GryphonBarEndsDB
+## AddonCompartmentFunc: RaimkUI_OnAddonCompartmentClick
+
+RaimkUI.lua
+Locale.lua
+Profiles.lua
+Modules\Gryphons.lua
+Modules\Frames.lua
+Modules\Hud.lua
+Modules\QualityOfLife.lua
+Modules\Minimap.lua
+Modules\Borders.lua
+Modules\ActionBars.lua
+Modules\BarFade.lua
+Modules\BuffTimers.lua
+Modules\Character.lua
+Modules\Teleports.lua
+Modules\Appearance.lua
+Modules\Windows.lua
+Options.lua
